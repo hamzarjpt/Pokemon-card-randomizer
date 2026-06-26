@@ -1,0 +1,27 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+.card{
+  width: 4.9rem;
+  border: 1.5px black solid;
+  height: 95px;
+  border-radius: 8px;
+  margin-block: 4px;
+  margin-inline: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.card img{
+    width: 100%;
+}
